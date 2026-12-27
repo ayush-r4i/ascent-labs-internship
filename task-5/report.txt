@@ -1,0 +1,9 @@
+Name       Percentage  Grade
+Ayush          84.33%  A
+Priya          93.67%  A+
+Sneha          31.00%  F
+
+Skipped records:
+Line 3: invalid mark 'abc' for Rahul
+Line 5: expected a name and 3 marks
+Line 6: mark out of range '105' for Neha

@@ -1,0 +1,6 @@
+Ayush,85,90,78
+Priya,92,95,94
+Rahul,45,abc,60
+Sneha,35,30,28
+Amit,70,80
+Neha,105,60,70
